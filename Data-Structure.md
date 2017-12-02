@@ -24,3 +24,6 @@ findCandidate(a[], size)
           maj_index = i;
           count = 1
 3.  Return a[maj_index]
+
+## Find missing number without duplicates:
+n * (n + 1) / 2
