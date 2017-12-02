@@ -27,3 +27,5 @@ findCandidate(a[], size)
 
 ## Find missing number without duplicates:
 n * (n + 1) / 2
+
+## Max to the right:
